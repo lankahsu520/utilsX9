@@ -15,7 +15,7 @@
 #include <signal.h>
 #include <getopt.h>
 
-#include "utilx9.h"
+#include "utilsx9.h"
 #include <sys/sysinfo.h>
 #include <libssh/libssh.h>
 

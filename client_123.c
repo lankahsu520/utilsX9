@@ -12,7 +12,7 @@
  * KIND, either express or implied.
  *
  ***************************************************************************/
-#include "utilx9.h"
+#include "utilsx9.h"
 
 QBUF_t qbuf_S;
 ChainX_t chainX_S =

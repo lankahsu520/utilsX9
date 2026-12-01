@@ -12,7 +12,7 @@
  * KIND, either express or implied.
  *
  ***************************************************************************/
-#include "utilx9.h"
+#include "utilsx9.h"
 
 int sshX_open_shell(SSH_t *ssh_req)
 {

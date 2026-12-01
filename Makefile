@@ -11,10 +11,10 @@ VERSION_MINOR = $(PJ_VERSION_MINOR)
 VERSION_REVISION = $(PJ_VERSION_REVISION)
 VERSION_FULL = $(VERSION_MAJOR).$(VERSION_MINOR).$(VERSION_REVISION)
 LIBNAME_A =
-LIBNAME_SO = utilx9
+LIBNAME_SO = utilsx9
 LIBNAME_MOD =
 
-LIBUTILX9_VERSION="0x$(shell printf "%02X" $(VERSION_MAJOR))$(shell printf "%03X" $(VERSION_MINOR))$(shell printf "%03X" $(VERSION_REVISION))"
+LIBUTILSX9_VERSION="0x$(shell printf "%02X" $(VERSION_MAJOR))$(shell printf "%03X" $(VERSION_MINOR))$(shell printf "%03X" $(VERSION_REVISION))"
 
 #** CFLAGS & LDFLAGS **
 CXX_SET=.cpp
@@ -49,7 +49,7 @@ LIBXXX_OBJS += \
 							statex_api.o \
 							thread_api.o \
 							cronx_api.o \
-							utilx9.o
+							utilsx9.o
 
 LIBXXX_OBJS += \
 							crc16.o \
@@ -76,7 +76,7 @@ endif
 HEADER_FILES = \
 							basic_def.h \
 							ubus_ex.h \
-							utilx9.h
+							utilsx9.h
 
 #** librarys **
 LIBS_yes = $(LIBXXXS_yes)
@@ -113,7 +113,7 @@ CLEAN_BINS += \
 
 #** Target (DUMMY_BINS) **
 DUMMY_BINS += \
-							util_123
+							utils_123
 
 # cpp
 DUMMY_BINS += \

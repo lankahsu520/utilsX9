@@ -14,7 +14,7 @@
  ***************************************************************************/
 #include <signal.h>
 
-#include "utilx9.h"
+#include "utilsx9.h"
 
 CLIST(OrgListHead);
 CLIST(CurrListHead);

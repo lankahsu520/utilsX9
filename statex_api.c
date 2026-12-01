@@ -12,7 +12,7 @@
  * KIND, either express or implied.
  *
  ***************************************************************************/
-#include "utilx9.h"
+#include "utilsx9.h"
 
 #define MAX_OF_QSTATEX     30
 

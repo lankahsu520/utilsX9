@@ -12,7 +12,7 @@
  * KIND, either express or implied.
  *
  ***************************************************************************/
-#include "utilx9.h"
+#include "utilsx9.h"
 
 //#define SAFE_SWAP_INC(x,y) ({ typeof(x) _x = SAFE_MIN(x,y); typeof(y) _y = SAFE_MAX(x,y); x = _x; y = _y})
 

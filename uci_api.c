@@ -12,7 +12,7 @@
  * KIND, either express or implied.
  *
  ***************************************************************************/
-#include "utilx9.h"
+#include "utilsx9.h"
 #include <ctype.h>
 
 int uci_list_free(UCIX_t *uci_req, const char *u_name, const char *u_key)

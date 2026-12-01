@@ -1,5 +1,5 @@
 # 1. Overview
-> utilx9 是一個集合常用的 Open-source 而後衍生出來的 library.
+> utilsX9 是一個集合常用的 Open-source 而後衍生出來的 library.
 >
 > 主要訴求是 -
 >   應用簡單化！
@@ -10,7 +10,7 @@
 > 經過多年的工作經驗，心想只是為了糊口飯吃，為什麼還要浪費在這些 Open-source 的文件裏打轉，於是一點一滴才整理出這些.
 
 > It is hard to read any usages of Open-source. They are lengthy. 
->utilx9 is the utility api. 
+>utilsX9 is the utility api. 
 > Here giving small api packages and easily to use. We can also get  the ideals from the demo programs
 
 # 2. Depend on
@@ -88,8 +88,8 @@
 #### - lws_api.c - [multithread call lws_callback_on_writable to send data ASAP](https://codesti.com/issue/warmcat/libwebsockets/2358)
 #### - nlink_123.c - [Monitoring Linux networking state using netlink](https://olegkutkov.me/2018/02/14/monitoring-linux-networking-state-using-netlink/)
 #### - nlink_456.c - [Port status polling via swconfig kernel module](http://centaur.sch.bme.hu/~leait/projects/openwrt/)
-#### - utilx9.h - [解读 /proc/$PID/status 中各种参数](https://my.oschina.net/aiguozhe/blog/125477)
-#### - utilx9.h - [RTP Library in C](https://sourceforge.net/projects/rtp-lib/)
+#### - utilsx9.h - [解读 /proc/$PID/status 中各种参数](https://my.oschina.net/aiguozhe/blog/125477)
+#### - utilsx9.h - [RTP Library in C](https://sourceforge.net/projects/rtp-lib/)
 
 # 3. Current Status
 
@@ -97,7 +97,7 @@
 
 # 4. Build
 
-> utilx9 本身就可以自行編譯
+> utilsX9 本身就可以自行編譯
 
 > 已經整合進 [xbox9](https://github.com/lankahsu520/xbox9)，相關步驟請參考 [xbox9](https://github.com/lankahsu520/xbox9)。
 
@@ -148,7 +148,7 @@ $ sudo apt-get --yes install libjson-c-dev
 $ vi config_customer
 PJ_HAS_MXML=yes
 
-$ vi utilx9.h
+$ vi utilsx9.h
 #define UTIL_EX_MXML
 
 #please patch mxml-2.11 with patches/mxml-2.11
@@ -160,7 +160,7 @@ $ vi utilx9.h
 $ vi config_customer
 PJ_HAS_LIBYUAREL=yes
 
-$ vi utilx9.h
+$ vi utilsx9.h
 #define UTIL_EX_YUAREL
 ```
 
@@ -170,7 +170,7 @@ $ vi utilx9.h
 $ vi config_customer
 PJ_HAS_LIBBACKTRACE=yes
 
-$ vi utilx9.h
+$ vi utilsx9.h
 #define UTIL_EX_BACKTRACE
 ```
 
@@ -183,7 +183,7 @@ $ ./backtrace_123
 *** stack smashing detected ***: terminated
 [20143/20143] app_signal_handler:88 - (signum: 6)
 [20143/20143] backtrace_alert:373 - ===== Obtained 10 stack frames =====
-/work/codebase/lankahsu520/utilx9/libutilx9.so.3(backtrace_alert+0x2e) [0x7f24e60030ce]
+/work/codebase/lankahsu520/utilsx9/libutilsx9.so.3(backtrace_alert+0x2e) [0x7f24e60030ce]
 /lib/x86_64-linux-gnu/libc.so.6(+0x43090) [0x7f24e5c88090]
 /lib/x86_64-linux-gnu/libc.so.6(gsignal+0xcb) [0x7f24e5c8800b]
 /lib/x86_64-linux-gnu/libc.so.6(abort+0x12b) [0x7f24e5c67859]
@@ -198,11 +198,11 @@ Aborted (core dumped)
 
 $ addr2line -Cfie backtrace_123 +0x16a8
 function_deep_2
-/work/codebase/lankahsu520/utilx9/backtrace_123.c:62
+/work/codebase/lankahsu520/utilsx9/backtrace_123.c:62
 
 $ addr2line -Cfie backtrace_123 +0x12e5
 main
-/work/codebase/lankahsu520/utilx9/backtrace_123.c:187
+/work/codebase/lankahsu520/utilsx9/backtrace_123.c:187
 ```
 
 #### - backtrace_456 - libbacktrace example.
@@ -214,7 +214,7 @@ $ ./backtrace_456
 *** stack smashing detected ***: terminated
 [37049/37049] app_signal_handler:88 - (signum: 6)
 0x7ff0d25ee7b0 backtraceX_alert
-        /work/codebase/lankahsu520/utilx9/backtrace_api.c:69
+        /work/codebase/lankahsu520/utilsx9/backtrace_api.c:69
 0x7ff0d224d08f ???
         /build/glibc-wuryBv/glibc-2.31/signal/../sysdeps/unix/sysv/linux/x86_64/sigaction.c:0
 0x7ff0d224d00b __GI_raise
@@ -228,11 +228,11 @@ $ ./backtrace_456
 0x7ff0d2339ca5 __stack_chk_fail
         /build/glibc-wuryBv/glibc-2.31/debug/stack_chk_fail.c:24
 0x55d40d6ed6c7 function_deep_2
-        /work/codebase/lankahsu520/utilx9/backtrace_456.c:62
+        /work/codebase/lankahsu520/utilsx9/backtrace_456.c:62
 0x55d40d6ed30e app_loop
-        /work/codebase/lankahsu520/utilx9/backtrace_456.c:71
+        /work/codebase/lankahsu520/utilsx9/backtrace_456.c:71
 0x55d40d6ed30e main
-        /work/codebase/lankahsu520/utilx9/backtrace_456.c:187
+        /work/codebase/lankahsu520/utilsx9/backtrace_456.c:187
 0x7ff0d222e082 __libc_start_main
         ../csu/libc-start.c:308
 0x55d40d6ed3fd ???
@@ -245,9 +245,9 @@ $ ./backtrace_456
 7ff0d229726d __libc_message ../sysdeps/posix/libc_fatal.c:155
 7ff0d2339cd9 __GI___fortify_fail /build/glibc-wuryBv/glibc-2.31/debug/fortify_fail.c:26
 7ff0d2339ca5 __stack_chk_fail /build/glibc-wuryBv/glibc-2.31/debug/stack_chk_fail.c:24
-55d40d6ed6c7 function_deep_2 /work/codebase/lankahsu520/utilx9/backtrace_456.c:62
-55d40d6ed30e app_loop /work/codebase/lankahsu520/utilx9/backtrace_456.c:71
-55d40d6ed30e main /work/codebase/lankahsu520/utilx9/backtrace_456.c:187
+55d40d6ed6c7 function_deep_2 /work/codebase/lankahsu520/utilsx9/backtrace_456.c:62
+55d40d6ed30e app_loop /work/codebase/lankahsu520/utilsx9/backtrace_456.c:71
+55d40d6ed30e main /work/codebase/lankahsu520/utilsx9/backtrace_456.c:187
 7ff0d222e082 __libc_start_main ../csu/libc-start.c:308
 55d40d6ed3fd _start ??:0
 ffffffffffffffff ?? ??:0
@@ -704,13 +704,13 @@ $ ./usb_123
 [433457/433457] main:349 - Bye-Bye !!!
 ```
 
-#### - util_123 - example.
+#### - utils_123 - example.
 
 ```bash
-$ ./util_123
+$ ./utils_123
 [8946/8946] main:23 - (Version: 0x03000000, 2922, 1710208772, lanka, 1710379668)
 [8946/8946] main:26 - (Debug LVL: 2, Expiration: 1861919999=20290101 075959, Time Diff: 1753.94)
-[8946/8946] main:27 - (Toolchain: , Path: , Build Path: /work/codebase/lankahsu520/utilx9)
+[8946/8946] main:27 - (Toolchain: , Path: , Build Path: /work/codebase/lankahsu520/utilsx9)
 [8946/8946] main:28 - (Name: github, Platform: linux, Save: /work/IoT, Work: /tmp/IoT)
 [8946/8946] main:29 - (ICLOUD: 192.168.50.148:9000-0, IFACE: enp0s8)
 [8946/8946] main:30 - (MCTT: 229.255.255.250:6288)
@@ -867,4 +867,4 @@ $ ./wsdiscovery_123
 
 # License
 
-> [utilx9](https://github.com/lankahsu520/utilx9) is under the New BSD License (BSD-3-Clause).
+> [utilsX9](https://github.com/lankahsu520/utilsX9) is under the New BSD License (BSD-3-Clause).

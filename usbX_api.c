@@ -12,7 +12,7 @@
  * KIND, either express or implied.
  *
  ***************************************************************************/
-#include "utilx9.h"
+#include "utilsx9.h"
 
 void usbX_dev_print_endpoint(const struct libusb_endpoint_descriptor *usb_endpoint)
 {

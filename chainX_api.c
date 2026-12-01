@@ -21,7 +21,7 @@
 #include <netinet/tcp.h> //TCP_NODELAY
 #include <arpa/inet.h> //inet_pton
 
-#include "utilx9.h"
+#include "utilsx9.h"
 
 #ifdef UTIL_EX_TTY
 static int chainX_tty_open(ChainX_t *chainX_req)

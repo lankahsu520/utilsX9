@@ -12,7 +12,7 @@
  * KIND, either express or implied.
  *
  ***************************************************************************/
-#include "utilx9.h"
+#include "utilsx9.h"
 
 #ifndef PJ_TOOLCHAIN_NAME
 #define PJ_TOOLCHAIN_NAME ""
@@ -27,7 +27,7 @@
 #endif
 
 #ifndef PJ_NAME
-#define PJ_NAME "utilx9"
+#define PJ_NAME "utilsx9"
 #endif
 
 #ifndef PJ_PLATFORM

@@ -12,7 +12,7 @@
  * KIND, either express or implied.
  *
  ***************************************************************************/
-#include "utilx9.h"
+#include "utilsx9.h"
 
 ThreadX_t tidx_data_A;
 ThreadX_t tidx_data_B;

@@ -15,7 +15,7 @@
 #include <signal.h>
 #include <getopt.h>
 
-#include "utilx9.h"
+#include "utilsx9.h"
 
 #define USE_ASYNC_CREATE
 #define USE_TIMER_CREATE
@@ -43,7 +43,7 @@ void uv_spawn_ping(void)
 
 	spawn_req->loop = uv_loop;
 
-	//SAFE_SPRINTF_EX(spawn_req->name, "./util_123");
+	//SAFE_SPRINTF_EX(spawn_req->name, "./utils_123");
 	SAFE_SPRINTF_EX(spawn_req->name, "ping");
 	spawn_req->argc = 0;
 	spawn_req->args[spawn_req->argc++] = spawn_req->name;

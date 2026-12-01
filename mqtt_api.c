@@ -12,7 +12,7 @@
  * KIND, either express or implied.
  *
  ***************************************************************************/
-#include "utilx9.h"
+#include "utilsx9.h"
 
 int mqtt_session_isconnect(MQTTX_t *mqtt_req)
 {

@@ -12,7 +12,7 @@
  * KIND, either express or implied.
  *
  ***************************************************************************/
-#include "utilx9.h"
+#include "utilsx9.h"
 
 #define LEDX_GPIOXX "/sys/class/leds/led"
 #define LED1_GPIO43 "/sys/class/leds/led1/brightness"
