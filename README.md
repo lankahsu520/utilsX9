@@ -17,79 +17,80 @@
 
 ## 2.1. Open-source
 
-#### - [curl](https://curl.haxx.se) (PJ_HAS_CURL / UTIL_EX_CURL)
+### - [curl](https://curl.haxx.se) (PJ_HAS_CURL / UTIL_EX_CURL)
 
-#### - [dbus](https://www.freedesktop.org/wiki/Software/dbus/) (PJ_HAS_DBUS / UTIL_EX_DBUS)
+### - [dbus](https://www.freedesktop.org/wiki/Software/dbus/) (PJ_HAS_DBUS / UTIL_EX_DBUS)
 
   > ```bash
   > $ sudo apt -y install libdbus-1-dev
   > ```
 
-#### - [fcgi2](http://fastcgi-archives.github.io/fcgi2/doc/fcgi-devel-kit.htm) (PJ_HAS_FASTCGI / UTIL_EX_FASTCGI)
+### - [fcgi2](http://fastcgi-archives.github.io/fcgi2/doc/fcgi-devel-kit.htm) (PJ_HAS_FASTCGI / UTIL_EX_FASTCGI)
 
-#### - [jansson](https://github.com/akheron/jansson) (PJ_HAS_JANSSON / UTIL_EX_JSON)
+### - [jansson](https://github.com/akheron/jansson) (PJ_HAS_JANSSON / UTIL_EX_JSON)
 
   > ```bash
   > $ sudo apt -y install libjansson-dev
   > ```
 
-#### - [json-c](https://github.com/json-c/json-c) (PJ_HAS_JSONC)
+### - [json-c](https://github.com/json-c/json-c) (PJ_HAS_JSONC)
 
-#### - [libbacktrace](https://github.com/ianlancetaylor/libbacktrace) (PJ_HAS_LIBBACKTRACE / UTIL_EX_BACKTRACE)
+### - [libbacktrace](https://github.com/ianlancetaylor/libbacktrace) (PJ_HAS_LIBBACKTRACE / UTIL_EX_BACKTRACE)
 
-#### - [libnl-tiny](https://git.openwrt.org/project/libnl-tiny.git) (PJ_HAS_LIBNL_TINY)
+### - [libnl-tiny](https://git.openwrt.org/project/libnl-tiny.git) (PJ_HAS_LIBNL_TINY)
 
-#### - [libssh](http://www.libssh.org) (PJ_HAS_LIBSSH / UTIL_EX_SSH)
+### - [libssh](http://www.libssh.org) (PJ_HAS_LIBSSH / UTIL_EX_SSH)
 
-#### - [libubox](https://openwrt.org/docs/techref/libubox) (PJ_HAS_LIBUBOX / UTIL_EX_UBOX)
+### - [libubox](https://openwrt.org/docs/techref/libubox) (PJ_HAS_LIBUBOX / UTIL_EX_UBOX)
 
-#### - [libusb](https://github.com/libusb/libusb) (PJ_HAS_LIBUSB / UTIL_EX_USB)
+### - [libusb](https://github.com/libusb/libusb) (PJ_HAS_LIBUSB / UTIL_EX_USB)
 
-#### - [libuv](https://github.com/libuv/libuv) (PJ_HAS_LIBUV / UTIL_EX_UV) 
+### - [libuv](https://github.com/libuv/libuv) (PJ_HAS_LIBUV / UTIL_EX_UV) 
 
-#### - [libwebsockets](https://libwebsockets.org) (PJ_HAS_LIBWEBSOCKETS / UTIL_EX_WEBSOCKETS)
+### - [libwebsockets](https://libwebsockets.org) (PJ_HAS_LIBWEBSOCKETS / UTIL_EX_WEBSOCKETS)
 
   > ```bash
   > $ sudo apt -y install libwebsockets-dev
   > ```
 
-#### - [libyuarel](https://github.com/jacketizer/libyuarel) (PJ_HAS_LIBYUAREL / UTIL_EX_YUAREL)
+### - [libyuarel](https://github.com/jacketizer/libyuarel) (PJ_HAS_LIBYUAREL / UTIL_EX_YUAREL)
 
-#### - [mosquitto](https://mosquitto.org) (PJ_HAS_MOSQUITTO / UTIL_EX_MQTT)
+### - [mosquitto](https://mosquitto.org) (PJ_HAS_MOSQUITTO / UTIL_EX_MQTT)
 
   > ```bash
   > $ sudo apt -y install libmosquitto-dev
   > ```
 
-#### - [mxml](https://www.msweet.org/mxml/) (PJ_HAS_MXML / UTIL_EX_MXML)
+### - [mxml](https://www.msweet.org/mxml/) (PJ_HAS_MXML / UTIL_EX_MXML)
 
 > (need to patch, please check patches/mxml-2.11)
 
-#### - [openssl](https://www.openssl.org) (PJ_HAS_OPENSSL / UTIL_EX_SSL)
+### - [openssl](https://www.openssl.org) (PJ_HAS_OPENSSL / UTIL_EX_SSL)
 
-#### - ~~swconfig (PJ_HAS_SWCONFIG / UTIL_EX_SWCONFIG)~~
+### - ~~swconfig (PJ_HAS_SWCONFIG / UTIL_EX_SWCONFIG)~~
 > ~~openwrt/package/network/config/swconfig~~
 
-#### - [ubus](https://openwrt.org/docs/techref/ubus) (PJ_HAS_UBUS)
+### - [ubus](https://openwrt.org/docs/techref/ubus) (PJ_HAS_UBUS)
 
-#### - [uci](https://openwrt.org/docs/techref/uci) (PJ_HAS_UCI / UTIL_EX_UCI)
+### - [uci](https://openwrt.org/docs/techref/uci) (PJ_HAS_UCI / UTIL_EX_UCI)
 
 ## 2.2. Internet Notes
 
-#### - internet-collect.c - [Hex Encode and Decode in C](https://nachtimwald.com/2017/09/24/hex-encode-and-decode-in-c/)
-#### - internet-collect.c - [Linux C语言实现urlencode和urldecode](https://ivanzz1001.github.io/records/post/cplusplus/2018/03/13/cpluscplus_urlencode)
-#### - internet-collect.c - [Howto base64 encode and decode with C and OpenSSL](https://devenix.wordpress.com/2008/01/18/howto-base64-encode-and-decode-with-c-and-openssl-2/)
-#### - internet-collect.c - [34.1 Backtraces](https://www.gnu.org/software/libc/manual/html_node/Backtraces.html)
-#### - clist_api.c - http://www.contiki-os.org
-#### - crc16.c - http://www.contiki-os.org
-#### - crc32alg.c - CRC32 code derived from work by Gary S. Brown.
-#### - chainX_api.c - [Linux RS-232 程式設計](http://shyuanliang.blogspot.com/2010/09/linux-rs-232.html)
-#### - lws_123.c - [simple-libwebsockets-example](https://github.com/iamscottmoyers/simple-libwebsockets-example)
-#### - lws_api.c - [multithread call lws_callback_on_writable to send data ASAP](https://codesti.com/issue/warmcat/libwebsockets/2358)
-#### - nlink_123.c - [Monitoring Linux networking state using netlink](https://olegkutkov.me/2018/02/14/monitoring-linux-networking-state-using-netlink/)
-#### - nlink_456.c - [Port status polling via swconfig kernel module](http://centaur.sch.bme.hu/~leait/projects/openwrt/)
-#### - utilsx9.h - [解读 /proc/$PID/status 中各种参数](https://my.oschina.net/aiguozhe/blog/125477)
-#### - utilsx9.h - [RTP Library in C](https://sourceforge.net/projects/rtp-lib/)
+### - internet-collect.c - [Hex Encode and Decode in C](https://nachtimwald.com/2017/09/24/hex-encode-and-decode-in-c/)
+### - internet-collect.c - [Linux C语言实现urlencode和urldecode](https://ivanzz1001.github.io/records/post/cplusplus/2018/03/13/cpluscplus_urlencode)
+### - internet-collect.c - [Howto base64 encode and decode with C and OpenSSL](https://devenix.wordpress.com/2008/01/18/howto-base64-encode-and-decode-with-c-and-openssl-2/)
+### - internet-collect.c - [34.1 Backtraces](https://www.gnu.org/software/libc/manual/html_node/Backtraces.html)
+### - clist_api.c - http://www.contiki-os.org
+### - crc16.c - http://www.contiki-os.org
+### - crc32alg.c - CRC32 code derived from work by Gary S. Brown.
+### - chainX_api.c - [Linux RS-232 程式設計](http://shyuanliang.blogspot.com/2010/09/linux-rs-232.html)
+### - lws_123.c - [simple-libwebsockets-example](https://github.com/iamscottmoyers/simple-libwebsockets-example)
+### - lws_api.c - [multithread call lws_callback_on_writable to send data ASAP](https://codesti.com/issue/warmcat/libwebsockets/2358)
+### - nlink_123.c - [Monitoring Linux networking state using netlink](https://olegkutkov.me/2018/02/14/monitoring-linux-networking-state-using-netlink/)
+
+### - nlink_456.c - [Port status polling via swconfig kernel module](http://centaur.sch.bme.hu/~leait/projects/openwrt/)
+### - utilsx9.h - [解读 /proc/$PID/status 中各种参数](https://my.oschina.net/aiguozhe/blog/125477)
+### - utilsx9.h - [RTP Library in C](https://sourceforge.net/projects/rtp-lib/)
 
 # 3. Current Status
 
@@ -177,7 +178,7 @@ $ vi utilsx9.h
 
 # 5. Example or Usage
 
-#### - backtrace_123 - backtrace example.
+## - backtrace_123 - backtrace example.
 
 ```bash
 $ ./backtrace_123
@@ -206,7 +207,7 @@ main
 /work/codebase/lankahsu520/utilsx9/backtrace_123.c:187
 ```
 
-#### - backtrace_456 - libbacktrace example.
+## - backtrace_456 - libbacktrace example.
 
 >export PJ_HAS_LIBBACKTRACE=yes, use backtrace_api.c.
 
@@ -255,7 +256,7 @@ ffffffffffffffff ?? ??:0
 Aborted (core dumped)
 ```
 
-#### - chainX_123 - socket example.
+## - chainX_123 - socket example.
 
 > use chainX_api.c.
 
@@ -293,9 +294,9 @@ $ ./chainX_123
 [40677/40677] main:202 - ssid:
 ```
 
-#### - client_123 - socket client.
+## - client_123 - socket client.
 > use chainX_api.c.
-#### - clist_123 - link list example.
+## - clist_123 - link list example.
 > use clist_api.c , use contiki\core\lib\list.*.
 
 ```bash
@@ -322,7 +323,7 @@ $ ./clist_123
 [8338/8338] main:55 - clist_pop ~~~ (num: 9)
 ```
 
-#### - cronx_123 - crontab example.
+## - cronx_123 - crontab example.
 
 > parse crontab string ("minute" "hour" "day of month" "month" "day of week" "year, 2020+"), similar to crontab, to use cronx_api.c
 
@@ -345,7 +346,7 @@ $ ./cronx_123 -a "*/1 * * * * 2024 " -d 3
 [8985/8985] main:310 - Bye-Bye !!!
 ```
 
-#### - dbusx_456 - dbus example.
+## - dbusx_456 - dbus example.
 
 > export PJ_HAS_DBUS=yes, use dbusx_api.c.
 >
@@ -363,7 +364,7 @@ $ ./dbusx_456 -e 123
 [3003/3004] demo_signal_name_cb:113 - Got !!! (signal_name: DBUS_TYPE_INT64, reqStr: 64)
 ```
 
-#### - demo_000 - c template.
+## - demo_000 - c template.
 
 ```bash
 $ ./demo_000
@@ -372,7 +373,7 @@ $ ./demo_000
 [3011/3011] app_loop:52 - (cksum: 22044)
 [3011/3011] main:156 - Bye-Bye !!!
 ```
-#### - demo_123 - a example.
+## - demo_123 - a example.
 ```bash
 $ ./demo_123
 [3013/3013] main:44 - String testing ...
@@ -404,9 +405,10 @@ $ ./demo_123
 [3013/3013] main:189 - datetime ...
 [3013/3013] main:190 - (time_now_full: 2024-03-14 09:43:34)
 ```
-#### - http_client_123 - http client example.
+## - http_client_123 - http client example.
 >export PJ_HAS_CURL=yes, use curl_api.c.
-#### - jqx - it is similar to jq.
+## - jqx - it is similar to jq.
+
 > jqx only support reads from pipe. 
 
 ```bash
@@ -419,7 +421,7 @@ $ cat Music.json | ./jqx .Items[3].Sponsor.L[].S
 "snake"
 ```
 
-#### - json_123 - json example.
+## - json_123 - json example.
 
 > export PJ_HAS_JANSSON=yes, use json_api.c.
 
@@ -452,16 +454,16 @@ $ ./json_123
 [3032/3032] main:228 - (cJson: {"sunrise":"3:22:56 AM","sunset":"5:10:20 PM","time_utc":1652853043})
 ```
 
-#### - led_123 - led controller example.
-#### - lws_123 - a websocket example.
+## - led_123 - led controller example.
+## - lws_123 - a websocket example.
 
 > export PJ_HAS_LIBWEBSOCKETS=yes, use lws_api.c.
 
-#### - mqtt_123 - a mqtt example.
+## - mqtt_123 - a mqtt example.
 
 > export PJ_HAS_MOSQUITTO=yes, use mqtt_api.c.
 
-#### - multicast_cli & multicast_srv - multicast example.
+## - multicast_cli & multicast_srv - multicast example.
 
 > use multicast_api.c.
 
@@ -488,8 +490,8 @@ sendto (buff: 3)
 sendto (buff: 4)
 ```
 
-#### - ~~nlink_123 & nlink_456 - netlink example. got from internet.~~
-#### - nlink_789 netlink example
+## - ~~nlink_123 & nlink_456 - netlink example. got from internet.~~
+## - nlink_789 netlink example
 > use chainX_api.c (CHAINX_MODE_ID_NETLINK).
 
 > AF_NETLINK 的操作
@@ -505,7 +507,7 @@ $ ./nlink_789
 [9442/9443] netlink_recv:34 - Got !!! (ifname: docker0, index: 5, status: DOWN)
 ```
 
-#### - onvif_client_123 - onvif client example.
+## - onvif_client_123 - onvif client example.
 
 > export PJ_HAS_MXML=yes, use onvif_api.c.
 
@@ -515,7 +517,7 @@ $ ./nlink_789
 $ ./onvif_client_123
 ```
 
-#### - ping_123 - ping example.
+## - ping_123 - ping example.
 
 >use chainX_api.c.
 
@@ -535,8 +537,8 @@ $ sudo ./ping_123 -i 1 -c 3 google.com
 [35735/35735] main:109 - (count: 3/3)
 ```
 
-#### - proc_list_123 & proc_watch - a system and proc information example.
-#### - queuex_123 - a queue example.
+## - proc_list_123 & proc_watch - a system and proc information example.
+## - queuex_123 - a queue example.
 
 > use queuex_api.c.
 
@@ -561,7 +563,7 @@ $ ./queuex_123
 [8651/8652] test_q_exec_cb:38 - (data_pop->idx: 4)
 ```
 
-#### - select_123 - select example.
+## - select_123 - select example.
 
 > Call select instead of sleep
 >
@@ -574,11 +576,11 @@ $ ./select_123
 [373204/373204] main:182 - Bye-Bye !!!
 ```
 
-#### - sshX_123 - ssh example.
+## - sshX_123 - ssh example.
 
 > export PJ_HAS_LIBSSH=yes, use ssh_api.c.
 
-#### - statex_123 - state machine example.
+## - statex_123 - state machine example.
 > use statex_api.c.
 
 > 一般人都會用 switch - case 實作 state machine，常會發生跳離目前的狀態後，忘了處理後續狀態，造成程式就此停擺。
@@ -610,8 +612,8 @@ $ ./statex_123
 [8842/8842] sys_free2_cb:23 - __________ Enter __________
 ```
 
-#### - ~~swlink_123 - swconfig example. (depend on linux kernel)~~
-#### - thread_123 - thread example.
+## - ~~swlink_123 - swconfig example. (depend on linux kernel)~~
+## - thread_123 - thread example.
 
 > use thread_api.c.
 
@@ -654,7 +656,7 @@ $ ./thread_123
 [372895/372895] main:93 - Bye-Bye !!!
 ```
 
-#### - tty_123 - a tty example. 
+## - tty_123 - a tty example. 
 > use chainX_api.c.
 
 > tty 的連線程式
@@ -663,29 +665,29 @@ $ ./thread_123
 $ ./tty_123 -t /dev/ttyS0 -b 57600n8
 ```
 
-#### - tunnel_123 - ssh tunnel example.
+## - tunnel_123 - ssh tunnel example.
 
 > export PJ_HAS_LIBSSH=yes, use ssh_api.c.
 
-#### - ubox_123 - ubox example.
+## - ubox_123 - ubox example.
 
 > export PJ_HAS_LIBUBOX=yes,.
 
 > 操控 [libubox](https://github.com/openwrt/libubox)
 
-#### - ubus_123 - ubus example.
+## - ubus_123 - ubus example.
 
 > export PJ_HAS_UBUS=yes, use ubus_api.c.
 
 > 操控 ubus (OpenWrt micro bus architecture)
 
-#### - uci_123 - uci example.
+## - uci_123 - uci example.
 
 > export PJ_HAS_UCI=yes, use uci_api.c.
 
 > 操控 OpenWrt UCI (Unified Configuration Interface) 
 
-#### - usb_123 - usb example.
+## - usb_123 - usb example.
 
 > export PJ_HAS_LIBUSB=yes, use usbX_api.c.
 
@@ -705,7 +707,7 @@ $ ./usb_123
 [433457/433457] main:349 - Bye-Bye !!!
 ```
 
-#### - utils_123 - example.
+## - utils_123 - example.
 
 ```bash
 $ ./utils_123
@@ -723,7 +725,7 @@ $ ./utils_123
 [8946/8946] main:44 - BIT_INVERSE(num,3) (num: 0x0000015D, num.bit2: 1, num.bit3: 1)
 ```
 
-#### - uv_000 - uv template.
+## - uv_000 - uv template.
 
 > export PJ_HAS_LIBUV=yes, use uv_api.c.
 
@@ -739,7 +741,7 @@ $ ./uv_000
 [8948/8948] main:255 - Bye-Bye !!!
 ```
 
-#### - uv_123 - uv example.
+## - uv_123 - uv example.
 
 > export PJ_HAS_LIBUV=yes, use uv_api.c.
 
@@ -793,7 +795,7 @@ $ ./uv_123
 [428761/428761] main:514 - Bye-Bye !!!
 ```
 
-#### - uv_spawn_123 - uv spawn example.
+## - uv_spawn_123 - uv spawn example.
 
 > export PJ_HAS_LIBUV=yes, use uv_api.c.
 
@@ -837,7 +839,7 @@ $ ./uv_spawn_123
 [4179/4179] main:328 - Bye-Bye !!!
 ```
 
-#### - wsdiscovery_123 - WS-Discovery example.
+## - wsdiscovery_123 - WS-Discovery example.
 
 > export PJ_HAS_MXML=yes, use wsdiscovery_api.c.
 
@@ -845,7 +847,7 @@ $ ./uv_spawn_123
 $ ./wsdiscovery_123
 ```
 
-#### - ~~gbusx_123 - a  example.~~
+## - ~~gbusx_123 - a  example.~~
 > use gbusx_api.c.
 
 
