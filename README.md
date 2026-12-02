@@ -99,8 +99,6 @@
 
 > utilsX9 本身就可以自行編譯
 
-> 已經整合進 [xbox9](https://github.com/lankahsu520/xbox9)，相關步驟請參考 [xbox9](https://github.com/lankahsu520/xbox9)。
-
 ```bash
 $ make
 $ make install
@@ -110,10 +108,13 @@ $ make romfs
 $ make target_install 
 # will be installed ${PJ_INSTALL_TARGET} - /work/rootfs
 ```
+
 ```bash
 # 上面過於複雜，簡單化
 $ ./build-make.sh build
 ```
+
+> 已經整合進 [xbox520](https://github.com/lankahsu520/xbox520)，相關步驟請參考 [xbox520](https://github.com/lankahsu520/xbox520)。
 
 ## 4.1. environment (without libmxml and libyuarel)
 
